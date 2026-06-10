@@ -1,0 +1,41 @@
+# Raw competition data (16 GB — download from Kaggle)
+birdclef-2026/
+birdclef-2026.zip
+*.zip
+
+# Precomputed embeddings (rebuild from pipeline)
+embeddings_*.npz
+*.npz
+
+# Trained model artifacts (large + reproducible)
+*.pth
+*.pt
+*.pkl
+*.joblib
+kaggle_models/Cnn14_*.pth
+kaggle_models/panns_inference/
+kaggle_models/torchlibrosa/
+kaggle_models_v2/best_*.pth
+
+# Keep small config/label files in kaggle_models_v2/
+!kaggle_models_v2/config.json
+!kaggle_models_v2/history_fold0.csv
+
+# Untitled scratch
+Untitled.ipynb
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,32 @@
+# Core
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.8.4
+seaborn==0.13.2
+tqdm==4.66.4
+
+# Audio
+librosa==0.10.2
+soundfile==0.12.1
+audiomentations==0.36.0
+
+# Deep Learning (CPU, no torchvision)
+torch==2.3.0+cpu
+torchaudio==2.3.0+cpu
+
+# PANNs
+panns-inference==0.1.0
+
+# timm (no deps to avoid torchvision conflict)
+huggingface-hub==0.23.4
+safetensors==0.4.3
+timm==0.9.16
+
+# ML
+scikit-learn==1.5.0
+lightgbm==4.3.0
+xgboost==2.0.3
+
+# Utils
+jupyter==1.0.0
+ipykernel==6.29.4
